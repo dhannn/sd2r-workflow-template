@@ -4,7 +4,7 @@ SD²R is a software development methodology designed to maximize knowledge acqui
 **The Basic Idea:** AI builds a prototype that never gets push to `dev` nor `prod` branches but rather, serves as a learning artifact for the developer.
 
 ## Workflow Stages
-The workflow consists of four cyclical, iterative stages -- specification, discovery, decomposition, and reconstruction.
+The workflow consists of four cyclical, iterative stages -- specify, discovery, decomposition, and reconstruction.
 
 ### Specification
 Specification forces the developer to the describe precisely the features they need. The feature should be small and simple enough. To gauge simplicity, simply ask:
@@ -43,9 +43,11 @@ After this, you select your next feature for discovery.
 
 ## Pilot Testing My Workflow
 
-To test conduct an initial pilot evaluation of SD²R, I will apply it to create Go scripts for automating this workflow.
+Before I trust this workflow on a large project (like my thesis), I want to stress-test it on something much smaller. I will apply the workflow to create Go scripts for automating this workflow.
 
 Why? I don't know Go. I want to learn Go. I'm unfamiliar with its syntax so I have to learn unfamiliar concepts. The scope is small enough (4 - 5 small features) to be helpful for a pilot test. Plus, the artifact itself is helpful for the workflow.
+
+> 📌 This workflow is evolving. I'm treating this repository as a living laboratory. Every cycle teaches me something--not just about Go, but about SD²R itself If the workflow changes, that's a success.
 
 ### Features I'm Testing
 For pilot testing, I will implement following features using:
@@ -69,5 +71,3 @@ To guide and scaffold this process, I aim to answer four general questions every
 - Which notes were actually useful during reconstruction?
 
 I will add, modify, or remove any components within the workflow when necessary.
-
-The objective of the pilot is not to validate that SD²R is superior to existing workflows, but to identify strengths, weaknesses, and opportunities for refinement before applying it to larger, higher-stakes software projects.
