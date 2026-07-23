@@ -13,3 +13,6 @@
         - Reconstruction phase: 10 minutes
 - For reconstruction, it's not as much as recreating the literal feature in prototype (since the feature in prototype is a smaller scoped down version) but rather integrate your mental model to your actual project
 - For every cycle, best practice is to have a separate chat
+- After testing each prototype, check the output. See if it matches your expected feature. Maybe it does. Maybe it does not. If not, maybe it's better? Maybe you can learn smth about it? Or maybe not.
+    - Case in point re: Markdown template
+- ALSO, consider as well whether the rest of discovery backlog is still needed (e.g. is it still important?)
