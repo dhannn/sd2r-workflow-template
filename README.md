@@ -43,7 +43,7 @@ After this, you select your next feature for discovery.
 
 ## Pilot Testing My Workflow
 
-To test the effectiveness of this workflow, I will apply it to create Go scripts for automating this workflow.
+To test conduct an initial pilot evaluation of SD²R, I will apply it to create Go scripts for automating this workflow.
 
 Why? I don't know Go. I want to learn Go. I'm unfamiliar with its syntax so I have to learn unfamiliar concepts. The scope is small enough (4 - 5 small features) to be helpful for a pilot test. Plus, the artifact itself is helpful for the workflow.
 
@@ -60,5 +60,12 @@ For pilot testing, I will implement following features using:
 
 ### Evaluation
 To collect insights for workflow refinement, I will maintain an `insights.md` file in the `notes` directory.
+
+To guide and scaffold this process, I aim to answer four general questions every cycle:
+- How can SD²R improve my understanding of unfamiliar languages and its concepts?
+- Can I reconstruct features without referencing prototype code?
+- Which stage provides the most learning?
+- Which stage introduces the most friction?
+- Which notes were actually useful during reconstruction?
 
 I will add, modify, or remove any components within the workflow when necessary.
