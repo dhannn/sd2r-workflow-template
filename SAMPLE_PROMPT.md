@@ -2,7 +2,7 @@ Create a simple prototype that will help the developer learn based on the follow
 
 The prototype should be: 1) small and limited, and 2) pedagogically helpful.
 
-Read `PROJECT_CONTEXT.md` before working on the prototype.
+Read `PROJECT_CONTEXT.md` before working on the prototype. Do not read other files unless explicitly stated in this prompt. Only add files on the defined project subdirectory.
 
 <LEARNING-OUTCOME>
 </LEARNING-OUTCOME>

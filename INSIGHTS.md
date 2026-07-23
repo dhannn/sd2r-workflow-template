@@ -5,3 +5,11 @@
     ...
     - For Reconstruction phase, 1) delete the AI prototype directory, 2) go to working branch and 3) get only the notes. -> I want to delete folders in Go, I want to interface with system calls to execute `git` commmands in Go.]
 - I might need to get actual minutes for each cycle to make it small and use parkinsons law.
+    - Preliminary values 
+        - Discovery phase: 5 minutes
+            - If time goes beyond, feature too big!!!
+        - Deconstruction phase: 10 minutes
+            - Aim for minimum viable coverage
+        - Reconstruction phase: 10 minutes
+- For reconstruction, it's not as much as recreating the literal feature in prototype (since the feature in prototype is a smaller scoped down version) but rather integrate your mental model to your actual project
+- For every cycle, best practice is to have a separate chat
