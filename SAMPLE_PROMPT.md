@@ -5,12 +5,10 @@ The prototype should be: 1) small and limited, and 2) pedagogically helpful.
 Read `PROJECT_CONTEXT.md` before working on the prototype.
 
 <LEARNING-OUTCOME>
-I want to learn how to create a simple Go CLI app project.
 </LEARNING-OUTCOME>
 
 
 <PROJECT-SUBDIRECTORY>
-`ai-prototype\go-hello-world`
 </PROJECT-SUBDIRECTORY>
 
 ------------------------------
