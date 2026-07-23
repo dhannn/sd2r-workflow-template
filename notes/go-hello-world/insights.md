@@ -17,3 +17,10 @@
     - ANSWER: yep!! `go build` is the one compiling. it inherits the title defined in module file (go.mod)
 - QUESTION: What's the best Go-idiomatic way to build a CLI app that automates custom workflow? Architecturally and logistically?
 - QUESTION: related to that, any coding conventions for Go?
+
+For importing your own packages, start by creating a second package in a sibling directory and import it by the module path plus folder path. That will show how module names and package paths connect.
+For variable declarations, learn the three core forms first: var name type, var name = value, and name := value inside functions.
+For compiled output, use go build after you’re comfortable with go run; it will create the binary for the current module.
+For idiomatic CLI structure, look at a small split like cmd/ for entrypoints and internal/ for reusable workflow logic.
+For conventions, focus next on naming, package size, error returns, and keeping main thin.
+
