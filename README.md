@@ -69,3 +69,5 @@ To guide and scaffold this process, I aim to answer four general questions every
 - Which notes were actually useful during reconstruction?
 
 I will add, modify, or remove any components within the workflow when necessary.
+
+The objective of the pilot is not to validate that SD²R is superior to existing workflows, but to identify strengths, weaknesses, and opportunities for refinement before applying it to larger, higher-stakes software projects.
