@@ -8,8 +8,9 @@ If you need a quick lookup for things you think is relevant, simply add it here:
     - flag.Args after Parse for none `--flag` args
 - map
     - map literal is map[key_type]val_type { [key: val]* }
-- explore:
+- explore if needed:
     - text/template
+    - flag.NewFlagSet("specify", flag.ExitOnError)
 - struct + type aliasing:
     - type struct { <id> <type> }
 - `for name, body := range markdownTemplates` for iteration of maps
