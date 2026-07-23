@@ -1,0 +1,9 @@
+- `path/pathfile` for path stuff
+- `os` still for file processing
+- QUESTION: err := os.MkdirAll(childDir, 0o755); err != nil, this syntax lowkey kinda crazy
+    - im guessing it does the first part first (left of ";") then whtv var made in that part can be use for the right side of the ";" to be a conditional
+    - i assume this is a
+- QUESTION: what's 0o755? 
+    - maybe perms?
+    - ANSWER: confirmed!! it is perms. that;s standard public dir
+- QUESTION: fprintf == error?
