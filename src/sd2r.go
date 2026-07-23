@@ -21,6 +21,18 @@ func main() {
 		}
 
 		specify(args[1])
+	case "discovery":
+		if len(args) == 1 {
+
+		}
+	case "decompose":
+		if len(args) == 1 {
+
+		}
+	case "reconstruct":
+		if len(args) == 1 {
+
+		}
 	}
 }
 
